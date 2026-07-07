@@ -70,12 +70,12 @@ export default function StyleFinderQuiz({ onSelectFrame }: { onSelectFrame: (id:
   return (
     <div className="bg-gradient-to-br from-[#0f172a] to-[#1e293b] text-white rounded-3xl p-6 md:p-8 shadow-2xl border border-slate-800 relative overflow-hidden">
       {/* Background radial highlight */}
-      <div className="absolute top-0 right-0 w-80 h-80 rounded-full bg-teal-500/10 blur-3xl pointer-events-none" />
+      <div className="absolute top-0 right-0 w-80 h-80 rounded-full bg-red-500/10 blur-3xl pointer-events-none" />
 
       <div className="relative z-10 space-y-6">
         <div className="flex items-center gap-2">
           <Sparkles className="w-5 h-5 text-amber-400 animate-pulse" />
-          <span className="text-[10px] font-mono font-bold tracking-widest text-teal-400 uppercase">
+          <span className="text-[10px] font-mono font-bold tracking-widest text-red-400 uppercase">
             ASESOR DE IMAGEN VIRTUAL
           </span>
         </div>
@@ -108,7 +108,7 @@ export default function StyleFinderQuiz({ onSelectFrame }: { onSelectFrame: (id:
                   className="bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-2xl p-4 text-center flex flex-col items-center justify-between space-y-3 cursor-pointer transition-all hover:scale-[1.02] h-48 group"
                 >
                   <div className="flex-1 flex items-center justify-center">
-                    <div className={`${opt.shape} group-hover:border-teal-400 group-hover:bg-slate-700/50 transition-colors`}>
+                    <div className={`${opt.shape} group-hover:border-red-500 group-hover:bg-slate-700/50 transition-colors`}>
                       <span className="text-[10px] font-mono text-slate-500 uppercase tracking-widest">{opt.label.slice(0,3)}</span>
                     </div>
                   </div>
@@ -150,8 +150,8 @@ export default function StyleFinderQuiz({ onSelectFrame }: { onSelectFrame: (id:
                   className="bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-2xl p-4 text-left flex flex-col justify-between space-y-2 cursor-pointer transition-all hover:scale-[1.01] group min-h-[100px]"
                 >
                   <div className="flex justify-between items-center w-full">
-                    <span className="font-bold text-xs text-white group-hover:text-teal-400 transition-colors">{opt.label}</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-slate-500 group-hover:text-teal-400 transition-colors" />
+                    <span className="font-bold text-xs text-white group-hover:text-red-400 transition-colors">{opt.label}</span>
+                    <ArrowRight className="w-3.5 h-3.5 text-slate-500 group-hover:text-red-400 transition-colors" />
                   </div>
                   <p className="text-[10px] text-slate-400 leading-relaxed">{opt.desc}</p>
                 </button>
@@ -193,7 +193,7 @@ export default function StyleFinderQuiz({ onSelectFrame }: { onSelectFrame: (id:
                   }}
                   className="bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-2xl p-4 text-center flex flex-col items-center justify-between space-y-2 cursor-pointer transition-all hover:scale-[1.02] group h-36"
                 >
-                  <span className="font-bold text-xs text-white group-hover:text-teal-400 transition-colors mt-2">{opt.label}</span>
+                  <span className="font-bold text-xs text-white group-hover:text-red-400 transition-colors mt-2">{opt.label}</span>
                   <p className="text-[9px] text-slate-400 leading-snug">{opt.desc}</p>
                 </button>
               ))}
@@ -216,7 +216,7 @@ export default function StyleFinderQuiz({ onSelectFrame }: { onSelectFrame: (id:
                 DIAGNÓSTICO ESTÉTICO LISTO
               </span>
               <h4 className="text-2xl font-extrabold font-display leading-tight text-white mt-2">
-                Tu Montura Perfecta es la <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-amber-300">{recommendation.brand} {recommendation.name}</span>
+                Tu Montura Perfecta es la <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-amber-300">{recommendation.brand} {recommendation.name}</span>
               </h4>
               <p className="text-slate-400 text-xs mt-1">
                 Análisis basado en la morfología de tu rostro ({faceShape}), uso recomendado ({primaryUsage}) y material preferido ({materialPref}).
@@ -227,7 +227,7 @@ export default function StyleFinderQuiz({ onSelectFrame }: { onSelectFrame: (id:
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6 bg-slate-950/60 border border-slate-800 p-5 rounded-2xl">
               {/* Glasses SVG graphic */}
               <div className="md:col-span-4 bg-slate-900 rounded-xl border border-slate-800/80 p-4 flex flex-col justify-center items-center">
-                <Glasses className="w-12 h-12 text-teal-400 mb-2 animate-bounce" />
+                <Glasses className="w-12 h-12 text-red-400 mb-2 animate-bounce" />
                 <span className="text-[8px] font-mono text-slate-400 uppercase">MARCA OFICIAL</span>
                 <strong className="text-xs text-amber-400 font-extrabold tracking-widest uppercase mt-0.5">{recommendation.brand}</strong>
                 <span className="text-[10px] font-mono text-slate-300 font-semibold mt-1">{recommendation.price}</span>
@@ -236,8 +236,8 @@ export default function StyleFinderQuiz({ onSelectFrame }: { onSelectFrame: (id:
               {/* Explanatory text */}
               <div className="md:col-span-8 flex flex-col justify-between space-y-3">
                 <div>
-                  <h5 className="font-bold text-xs text-teal-300 uppercase tracking-wide flex items-center gap-1.5 font-sans">
-                    <CheckCircle2 className="w-4 h-4 text-teal-400" />
+                  <h5 className="font-bold text-xs text-red-300 uppercase tracking-wide flex items-center gap-1.5 font-sans">
+                    <CheckCircle2 className="w-4 h-4 text-red-400" />
                     <span>¿Por qué armoniza contigo?</span>
                   </h5>
                   <p className="text-slate-300 text-[11px] leading-relaxed mt-1.5">
@@ -258,7 +258,7 @@ export default function StyleFinderQuiz({ onSelectFrame }: { onSelectFrame: (id:
                 onClick={() => {
                   onSelectFrame(recommendation.id);
                 }}
-                className="bg-[#0f766e] hover:bg-[#0d5e58] text-white text-[11px] font-bold uppercase tracking-wider px-5 py-3 rounded-xl transition-all shadow-md inline-flex items-center gap-2 cursor-pointer border border-teal-500/20"
+                className="bg-red-600 hover:bg-red-700 text-white text-[11px] font-bold uppercase tracking-wider px-5 py-3 rounded-xl transition-all shadow-md inline-flex items-center gap-2 cursor-pointer border border-red-500/20"
               >
                 <Glasses className="w-4 h-4 text-amber-300" />
                 <span>Pruébatela en Tiempo Real</span>

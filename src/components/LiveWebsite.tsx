@@ -55,6 +55,20 @@ interface Frame {
   svgHeight: number;
 }
 
+interface ContactLens {
+  id: string;
+  brand: string;
+  name: string;
+  duration: "Diario" | "Quincenal" | "Mensual";
+  type: "Esférico" | "Astigmatismo (Tórico)" | "Multifocal" | "Cosmético";
+  material: string;
+  waterContent: string;
+  boxCount: string;
+  price: string;
+  description: string;
+  image: "box" | "daily" | "toric" | "multifocal";
+}
+
 const FRAMES: Frame[] = [
   {
     id: "rayban-wayfarer",
@@ -130,6 +144,162 @@ const FRAMES: Frame[] = [
     svgWidth: 190,
     svgHeight: 58,
     svgPath: "M15,10 Q55,8 80,25 Q95,25 110,25 Q135,8 175,10 C195,25 185,55 155,55 C125,55 110,38 Q95,38 80,38 C65,38 50,55 20,55 C-10,55 5,25 15,10"
+  },
+  {
+    id: "rayban-clubmaster",
+    brand: "Ray-Ban",
+    name: "Clubmaster Classic Gold",
+    type: "Oftálmica",
+    shape: "Redondo",
+    material: "Metal",
+    price: "$589,000 COP",
+    color: "Carey / Dorado",
+    dimensions: "51-21-145 mm",
+    description: "Diseño vintage clubmaster con puente metálico y cejas de acetato. Un clásico absoluto de la moda oftálmica.",
+    svgWidth: 195,
+    svgHeight: 54,
+    svgPath: "M10,15 Q50,12 80,22 H110 Q140,12 180,15 Q195,15 185,35 Q170,52 145,52 Q125,52 115,34 H75 Q65,52 45,52 Q20,52 10,35 Q5,15 10,15"
+  },
+  {
+    id: "oakley-pitchman",
+    brand: "Oakley",
+    name: "Pitchman Carbon Tech",
+    type: "Oftálmica",
+    shape: "Redondo",
+    material: "Titanio",
+    price: "$695,000 COP",
+    color: "Negro Carbono",
+    dimensions: "50-19-140 mm",
+    description: "Lentes de estilo redondeado con varillas de fibra de carbono ligera y bisagras Hollowpoint sin tornillos.",
+    svgWidth: 190,
+    svgHeight: 53,
+    svgPath: "M12,14 H178 C188,14 188,28 178,41 C165,48 140,48 125,40 Q110,28 95,28 Q80,28 65,40 C50,48 25,48 12,41 C2,28 2,14 12,14"
+  },
+  {
+    id: "rayban-aviator-sol",
+    brand: "Ray-Ban",
+    name: "Aviator Classic Sol",
+    type: "Sol",
+    shape: "Aviador",
+    material: "Metal",
+    price: "$649,000 COP",
+    color: "Arista Oro / Verde G-15",
+    dimensions: "58-14-135 mm",
+    description: "Creadas originalmente en 1937 para los aviadores norteamericanos. Excelente claridad visual y máxima protección UV.",
+    svgWidth: 205,
+    svgHeight: 64,
+    svgPath: "M10,14 Q60,14 95,19 H115 Q150,14 200,14 C215,31 195,61 165,61 Q135,61 120,39 Q105,39 90,39 Q75,61 45,61 Q15,61 0,31 C5,14 10,14"
+  },
+  {
+    id: "ch-vibrant-sol",
+    brand: "Carolina Herrera",
+    name: "CH Vibrant Summer",
+    type: "Sol",
+    shape: "Cat-Eye",
+    material: "Acetato",
+    price: "$720,000 COP",
+    color: "Rojo Lafam / Degradado Marrón",
+    dimensions: "54-18-140 mm",
+    description: "Añade drama y color sofisticado a tu look de sol con este diseño exclusivo en color rojo vibrante.",
+    svgWidth: 200,
+    svgHeight: 57,
+    svgPath: "M5,9 Q50,21 80,23 Q100,24 120,23 Q150,21 195,9 Q205,9 190,37 Q175,51 145,51 Q125,51 115,34 Q100,34 85,34 Q75,51 55,51 Q25,51 10,37 Q-5,9 5,9"
+  },
+  {
+    id: "vogue-casual-sol",
+    brand: "Vogue Eyewear",
+    name: "Vogue Casual Street",
+    type: "Sol",
+    shape: "Cat-Eye",
+    material: "Acetato",
+    price: "$489,000 COP",
+    color: "Negro Intenso / Lentes Oscuras",
+    dimensions: "53-17-140 mm",
+    description: "Montura gruesa retro de estilo cat-eye para el día a día. Liviana, resistente y con protección completa contra los rayos UV.",
+    svgWidth: 198,
+    svgHeight: 55,
+    svgPath: "M6,11 Q50,22 80,24 Q100,25 120,24 Q150,22 192,11 Q202,11 188,38 Q173,51 143,51 Q123,51 113,34 Q98,34 83,34 Q73,51 53,51 Q23,51 9,38 Q-3,11 6,11"
+  }
+];
+
+const CONTACT_LENSES: ContactLens[] = [
+  {
+    id: "acuvue-oasys-6",
+    brand: "Acuvue",
+    name: "Acuvue Oasys con Hydraclear Plus",
+    duration: "Quincenal",
+    type: "Esférico",
+    material: "Senofilcon A (Hidrogel de Silicona)",
+    waterContent: "38%",
+    boxCount: "Caja de 6 lentes",
+    price: "$199,000 COP",
+    description: "Excelente hidratación y confort excepcional para ojos expuestos a pantallas y aire acondicionado. Bloqueo UV de clase 1 de última generación.",
+    image: "box"
+  },
+  {
+    id: "acuvue-moist-30",
+    brand: "Acuvue",
+    name: "1-Day Acuvue Moist Desechables",
+    duration: "Diario",
+    type: "Esférico",
+    material: "Etafilcon A",
+    waterContent: "58%",
+    boxCount: "Caja de 30 lentes",
+    price: "$249,000 COP",
+    description: "Lentes de contacto diarios desechables ideales para un uso activo y libre de mantenimiento. Máxima higiene y frescura.",
+    image: "daily"
+  },
+  {
+    id: "air-optix-hydraglyde",
+    brand: "Air Optix",
+    name: "Air Optix plus Hydraglyde",
+    duration: "Mensual",
+    type: "Esférico",
+    material: "Lotrafilcon B (Hidrogel de Silicona)",
+    waterContent: "33%",
+    boxCount: "Caja de 6 lentes",
+    price: "$189,000 COP",
+    description: "Tecnología de escudo de plasma inteligente que resiste los depósitos de lípidos diarios para una visión clara todo el mes.",
+    image: "box"
+  },
+  {
+    id: "biofinity-toric",
+    brand: "Biofinity",
+    name: "Biofinity Toric para Astigmatismo",
+    duration: "Mensual",
+    type: "Astigmatismo (Tórico)",
+    material: "Comfilcon A",
+    waterContent: "48%",
+    boxCount: "Caja de 6 lentes",
+    price: "$269,000 COP",
+    description: "Diseño optimizado de balasto geométrico para una estabilidad excepcional y nitidez constante en astigmatismo elevado.",
+    image: "toric"
+  },
+  {
+    id: "dailies-total-1",
+    brand: "Dailies",
+    name: "Dailies Total 1 de Alcon Ultra Confort",
+    duration: "Diario",
+    type: "Esférico",
+    material: "Delefilcon A (Gradiente de Agua)",
+    waterContent: "80% en superficie",
+    boxCount: "Caja de 30 lentes",
+    price: "$310,000 COP",
+    description: "El primer lente de contacto con gradiente de agua del mundo. Casi 100% de agua en la superficie externa para un confort imperceptible.",
+    image: "daily"
+  },
+  {
+    id: "acuvue-oasys-multifocal",
+    brand: "Acuvue",
+    name: "Acuvue Oasys Multifocal Presbicia",
+    duration: "Quincenal",
+    type: "Multifocal",
+    material: "Senofilcon A",
+    waterContent: "38%",
+    boxCount: "Caja de 6 lentes",
+    price: "$299,000 COP",
+    description: "Diseño pupilar optimizado para presbicia. Permite una visión perfecta de cerca, a distancias intermedias y de lejos.",
+    image: "multifocal"
   }
 ];
 
@@ -173,10 +343,16 @@ export default function LiveWebsite() {
   const [activeTab, setActiveTab] = useState<"inicio" | "catalogo" | "citas" | "nosotros" | "blog">("inicio");
 
   // Filter states for catalogue
+  const [selectedCategory, setSelectedCategory] = useState<"oftalmicas" | "sol" | "contacto">("oftalmicas");
   const [brandFilter, setBrandFilter] = useState<string>("All");
   const [shapeFilter, setShapeFilter] = useState<string>("All");
   const [materialFilter, setMaterialFilter] = useState<string>("All");
   const [searchQuery, setSearchQuery] = useState<string>("");
+
+  // Contact lens filters
+  const [lensBrandFilter, setLensBrandFilter] = useState<string>("All");
+  const [lensDurationFilter, setLensDurationFilter] = useState<string>("All");
+  const [lensTypeFilter, setLensTypeFilter] = useState<string>("All");
 
   // Catalogue detail / Virtual Try-On state
   const [selectedFrame, setSelectedFrame] = useState<Frame>(FRAMES[0]);
@@ -250,6 +426,8 @@ export default function LiveWebsite() {
 
   // Filter frames
   const filteredFrames = FRAMES.filter((frame) => {
+    const categoryType = selectedCategory === "oftalmicas" ? "Oftálmica" : "Sol";
+    const matchesCategory = frame.type === categoryType;
     const matchesBrand = brandFilter === "All" || frame.brand === brandFilter;
     const matchesShape = shapeFilter === "All" || frame.shape === shapeFilter;
     const matchesMaterial = materialFilter === "All" || frame.material === materialFilter;
@@ -257,7 +435,19 @@ export default function LiveWebsite() {
       frame.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
       frame.brand.toLowerCase().includes(searchQuery.toLowerCase()) ||
       frame.description.toLowerCase().includes(searchQuery.toLowerCase());
-    return matchesBrand && matchesShape && matchesMaterial && matchesSearch;
+    return matchesCategory && matchesBrand && matchesShape && matchesMaterial && matchesSearch;
+  });
+
+  // Filter contact lenses
+  const filteredContactLenses = CONTACT_LENSES.filter((lens) => {
+    const matchesBrand = lensBrandFilter === "All" || lens.brand === lensBrandFilter;
+    const matchesDuration = lensDurationFilter === "All" || lens.duration === lensDurationFilter;
+    const matchesType = lensTypeFilter === "All" || lens.type === lensTypeFilter;
+    const matchesSearch =
+      lens.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      lens.brand.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      lens.description.toLowerCase().includes(searchQuery.toLowerCase());
+    return matchesBrand && matchesDuration && matchesType && matchesSearch;
   });
 
   const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -322,7 +512,7 @@ export default function LiveWebsite() {
         className={`sticky top-0 z-30 backdrop-blur-md border-b flex flex-col md:flex-row items-center justify-between px-6 py-4.5 transition-all duration-300 ${
           highContrast 
             ? "bg-black text-white border-white shadow-none" 
-            : "bg-slate-900/90 text-white border-slate-800/80 shadow-[0_2px_20px_-5px_rgba(0,0,0,0.3)]"
+            : "bg-[#002f6c]/95 text-white border-[#004b87]/40 shadow-[0_4px_25px_rgba(0,47,108,0.25)]"
         }`}
         role="navigation"
         aria-label="Navegación Óptica"
@@ -335,19 +525,19 @@ export default function LiveWebsite() {
           }}
           onMouseEnter={() => speakText("Óptica Escorcia Logo")}
         >
-          <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-teal-500 to-teal-700 flex items-center justify-center text-white shadow-[0_4px_12px_rgba(13,148,136,0.25)] border border-teal-400/20 group-hover:scale-105 transition-all duration-350">
+          <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-red-600 to-red-750 flex items-center justify-center text-white shadow-[0_4px_12px_rgba(227,6,19,0.3)] border border-red-400/20 group-hover:scale-105 transition-all duration-350">
             <Glasses className="w-6 h-6 text-white group-hover:rotate-6 transition-transform" />
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <span className="font-black text-lg tracking-widest font-display text-white bg-clip-text">ÓPTICA ESCORCIA</span>
-              <span className="bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 text-[8px] px-2 py-0.5 rounded-full font-extrabold uppercase font-mono tracking-wider shadow-xs">
+              <span className="font-black text-lg tracking-widest font-display text-white">ÓPTICA ESCORCIA</span>
+              <span className="bg-gradient-to-r from-red-600 to-red-750 text-white text-[8px] px-2.5 py-0.5 rounded-full font-extrabold uppercase font-mono tracking-wider shadow-xs">
                 Sede Urabá
               </span>
             </div>
             <div className="flex items-center gap-1.5 mt-0.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-              <p className="text-[10px] text-slate-400 font-medium tracking-wide uppercase">Lujo, Salud y Precisión Médica</p>
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              <p className="text-[10px] text-slate-300 font-medium tracking-wide uppercase">Lujo, Salud y Precisión Médica al estilo Lafam</p>
             </div>
           </div>
         </div>
@@ -374,12 +564,12 @@ export default function LiveWebsite() {
                   isTabActive
                     ? highContrast
                       ? "bg-white text-black border-2 border-yellow-400"
-                      : "bg-[#0f766e] text-white shadow-[0_4px_12px_rgba(15,118,110,0.3)] border border-teal-500/20 scale-[1.02]"
-                    : "text-slate-300 hover:text-white hover:bg-white/5"
+                      : "bg-red-600 text-white shadow-[0_4px_12px_rgba(227,6,19,0.35)] border border-red-500/20 scale-[1.02]"
+                    : "text-slate-100 hover:text-white hover:bg-white/5"
                 }`}
                 onMouseEnter={() => speakText(`Sección de ${tab.label}`)}
               >
-                <IconComp className={`w-3.5 h-3.5 ${isTabActive ? "text-amber-300" : "text-slate-400"}`} />
+                <IconComp className={`w-3.5 h-3.5 ${isTabActive ? "text-white" : "text-slate-300"}`} />
                 <span>{tab.label}</span>
               </button>
             );
@@ -390,10 +580,10 @@ export default function LiveWebsite() {
         <div className="flex items-center gap-2 mt-3 md:mt-0">
           <button
             onClick={() => setIsAccessibilityOpen(!isAccessibilityOpen)}
-            className="flex items-center gap-2 bg-slate-800/80 hover:bg-slate-700 text-white border border-slate-700/60 px-4 py-2.5 rounded-xl text-xs font-bold cursor-pointer transition-all hover:border-teal-500/30 shadow-xs"
+            className="flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white border border-white/10 px-4 py-2.5 rounded-xl text-xs font-bold cursor-pointer transition-all hover:border-red-500/30 shadow-xs"
             onMouseEnter={() => speakText("Panel de Accesibilidad")}
           >
-            <Sliders className="w-3.5 h-3.5 text-teal-400 animate-pulse" />
+            <Sliders className="w-3.5 h-3.5 text-red-400 animate-pulse" />
             <span className="hidden sm:inline font-mono tracking-wider uppercase text-[10px]">Accesibilidad</span>
           </button>
         </div>
@@ -489,49 +679,71 @@ export default function LiveWebsite() {
               screenReaderActive={screenReaderActive}
             />
 
-            {/* THREE QUICK INTENTION CARDS */}
-            <section className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* FOUR COOSE CATEGORIES STYLE LAFAM */}
+            <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
                 {
-                  title: "Examen de Optometría",
-                  desc: "Agenda tu consulta médica computarizada. Diagnóstico preciso de agudeza visual y examen clínico por refractometría digital.",
-                  action: () => setActiveTab("citas"),
-                  btnLabel: "Agendar Cita Médica",
-                  gradient: "from-teal-500/5 via-teal-500/0 to-slate-50",
-                  icon: Eye,
-                  color: "text-teal-600 bg-teal-50 border-teal-100/50",
-                  badge: "EQUIPOS DIGITALES"
-                },
-                {
-                  title: "Catálogo de Lujo",
-                  desc: "Colecciones originales importadas: Ray-Ban, Oakley, Carrera. Monturas ergonómicas de acetato italiano, titanio y metal satinado.",
-                  action: () => setActiveTab("catalogo"),
-                  btnLabel: "Explorar Modelos",
-                  gradient: "from-amber-500/5 via-amber-500/0 to-slate-50",
+                  title: "Gafas Oftálmicas",
+                  desc: "Colecciones con lentes de alta definición formulados. Elige monturas de titanio, acetato italiano o metal liviano.",
+                  action: () => {
+                    setActiveTab("catalogo");
+                    speakText("Abriendo catálogo de gafas oftálmicas.");
+                  },
+                  btnLabel: "Ver Oftálmicas",
+                  gradient: "from-blue-500/5 via-blue-500/0 to-slate-50",
                   icon: Glasses,
-                  color: "text-amber-700 bg-amber-50 border-amber-100/50",
-                  badge: "MARCAS IMPORTADAS"
+                  color: "text-blue-600 bg-blue-50 border-blue-100/50",
+                  badge: "FÓRMULA PRECISIÓN"
                 },
                 {
-                  title: "Sede en Apartadó",
-                  desc: "Visítanos en el Centro Profesional de Urabá, Apartadó. Consultorio clínico equipado con tecnología de vanguardia y estacionamiento cómodo.",
-                  action: () => setActiveTab("nosotros"),
-                  btnLabel: "Ver Ubicación y Horarios",
+                  title: "Gafas de Sol",
+                  desc: "Protección UV400 premium con estilo. Diseños icónicos Ray-Ban, Oakley, Carrera y Armani 100% auténticos.",
+                  action: () => {
+                    setActiveTab("catalogo");
+                    speakText("Abriendo catálogo de gafas de sol.");
+                  },
+                  btnLabel: "Ver Gafas de Sol",
+                  gradient: "from-red-500/5 via-red-500/0 to-slate-50",
+                  icon: Glasses,
+                  color: "text-red-600 bg-red-50 border-red-100/50",
+                  badge: "PROTECCIÓN UV400"
+                },
+                {
+                  title: "Lentes de Contacto",
+                  desc: "Libertad y confort visual 360°. Adaptación de lentes de contacto blandos, tóricos y cosméticos de marcas líderes.",
+                  action: () => {
+                    setActiveTab("catalogo");
+                    speakText("Abriendo sección de lentes de contacto.");
+                  },
+                  btnLabel: "Cotizar Lentes",
                   gradient: "from-sky-500/5 via-sky-500/0 to-slate-50",
-                  icon: MapPin,
+                  icon: Eye,
                   color: "text-sky-600 bg-sky-50 border-sky-100/50",
-                  badge: "FÁCIL ACCESO"
+                  badge: "COMODIDAD DIARIA"
+                },
+                {
+                  title: "Examen de la Vista",
+                  desc: "Optometría computarizada de última generación. Diagnóstico clínico completo por médicos especialistas.",
+                  action: () => {
+                    setActiveTab("citas");
+                    speakText("Abriendo agenda para examen de la vista.");
+                  },
+                  btnLabel: "Agendar Examen",
+                  gradient: "from-amber-500/5 via-amber-500/0 to-slate-50",
+                  icon: Calendar,
+                  color: "text-amber-600 bg-amber-50 border-amber-100/50",
+                  badge: "100% PROFESIONAL"
                 }
               ].map((card, idx) => {
                 const IconComp = card.icon;
                 return (
                   <div
                     key={idx}
-                    className={`bg-white bg-gradient-to-br ${card.gradient} border border-slate-200/80 rounded-3xl p-7 shadow-xs flex flex-col justify-between hover:border-slate-300 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 group/bento relative overflow-hidden`}
+                    className={`bg-white bg-gradient-to-br ${card.gradient} border border-slate-200/80 rounded-3xl p-6 shadow-xs flex flex-col justify-between hover:border-red-500/30 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 group/bento relative overflow-hidden`}
                     onMouseEnter={() => speakText(`${card.title}. ${card.desc}`)}
                   >
                     {/* Top glass reflection light line */}
-                    <div className="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-slate-300/20 to-transparent" />
+                    <div className="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-red-300/10 to-transparent" />
                     
                     <div>
                       <div className="flex justify-between items-center mb-5">
@@ -543,7 +755,7 @@ export default function LiveWebsite() {
                         </span>
                       </div>
                       
-                      <h3 className="font-extrabold text-lg text-slate-900 font-display mb-2.5 group-hover/bento:text-[#0f766e] transition-colors">
+                      <h3 className="font-extrabold text-base text-slate-900 font-display mb-2 group-hover/bento:text-red-600 transition-colors">
                         {card.title}
                       </h3>
                       <p className="text-slate-600 text-xs leading-relaxed font-sans">
@@ -553,7 +765,7 @@ export default function LiveWebsite() {
 
                     <button
                       onClick={card.action}
-                      className="mt-6 text-[11px] font-extrabold uppercase tracking-widest text-[#0f766e] flex items-center gap-2 hover:text-[#0d5e58] cursor-pointer group-hover/bento:translate-x-1 transition-transform duration-300"
+                      className="mt-5 text-[10px] font-extrabold uppercase tracking-widest text-red-600 flex items-center gap-1.5 hover:text-red-700 cursor-pointer group-hover/bento:translate-x-1 transition-transform duration-300"
                     >
                       <span>{card.btnLabel}</span>
                       <ChevronRight className="w-4 h-4 transition-transform group-hover/bento:translate-x-0.5" />
@@ -584,16 +796,39 @@ export default function LiveWebsite() {
               />
             </section>
 
-            {/* MARQUESINA DE SOCIEDAD / MARCAS AUTORIZADAS */}
-            <section className="bg-slate-50 border border-slate-200/50 rounded-2xl p-6 text-center space-y-4">
-              <span className="text-[10px] uppercase tracking-widest font-mono text-slate-400 font-bold block">
-                DISTRIBUIDOR AUTORIZADO DE MARCAS PREMIUM
-              </span>
-              <div className="flex flex-wrap justify-center items-center gap-8 md:gap-14 opacity-50 hover:opacity-75 transition-opacity py-2">
-                {["Ray-Ban", "Oakley", "Carrera", "Carolina Herrera", "Vogue Eyewear"].map((b, i) => (
-                  <div key={i} className="text-slate-800 text-sm font-extrabold tracking-widest font-display italic">
-                    {b.toUpperCase()}
-                  </div>
+            {/* MARQUESINA DE SOCIEDAD / MARCAS AUTORIZADAS INTERACTIVAS */}
+            <section className="bg-slate-50 border border-slate-200 rounded-3xl p-6 md:p-8 space-y-4">
+              <div className="text-center space-y-1">
+                <span className="text-[10px] uppercase tracking-widest font-mono text-red-600 font-bold block">
+                  DISTRIBUIDOR AUTORIZADO DE MARCAS PREMIUM (ESTILO LAFAM)
+                </span>
+                <p className="text-slate-500 text-[11px]">Haz clic en cualquier logotipo de marca para ver sus monturas disponibles en nuestro catálogo.</p>
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 py-2">
+                {[
+                  { name: "Ray-Ban", style: "font-serif tracking-tighter italic font-black" },
+                  { name: "Oakley", style: "font-sans uppercase tracking-widest font-black italic" },
+                  { name: "Carrera", style: "font-sans tracking-wide font-black uppercase text-red-600" },
+                  { name: "Carolina Herrera", style: "font-serif tracking-widest font-bold uppercase" },
+                  { name: "Vogue Eyewear", style: "font-serif tracking-widest uppercase text-slate-700" }
+                ].map((b, i) => (
+                  <button
+                    key={i}
+                    onClick={() => {
+                      setBrandFilter(b.name);
+                      setActiveTab("catalogo");
+                      speakText(`Filtrando catálogo por la marca ${b.name}`);
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className="flex flex-col items-center justify-center py-4 px-3 bg-white border border-slate-200/80 hover:border-red-500/40 hover:shadow-sm rounded-2xl transition-all cursor-pointer group/brand"
+                  >
+                    <span className={`text-xs text-slate-700 group-hover/brand:text-red-600 transition-colors ${b.style}`}>
+                      {b.name.toUpperCase()}
+                    </span>
+                    <span className="text-[8px] font-mono text-slate-400 mt-1 uppercase opacity-0 group-hover/brand:opacity-100 transition-opacity">
+                      Explorar Monturas
+                    </span>
+                  </button>
                 ))}
               </div>
             </section>
@@ -604,7 +839,7 @@ export default function LiveWebsite() {
             {/* TESTIMONIOS Y SOCIAL PROOF LOCAL */}
             <section className="space-y-6">
               <div className="text-center max-w-xl mx-auto space-y-1.5">
-                <span className="text-[10px] uppercase font-mono text-teal-600 font-bold">CONFIANZA COMPROBADA EN URABÁ</span>
+                <span className="text-[10px] uppercase font-mono text-red-600 font-bold">CONFIANZA COMPROBADA EN URABÁ</span>
                 <h2 className="text-2xl font-bold text-slate-900 font-display">La Calidad de Nuestro Servicio Clínico</h2>
                 <p className="text-slate-500 text-xs">Vea por qué más de 300 pacientes de Apartadó califican nuestra atención médica con 4.9 estrellas.</p>
               </div>
@@ -647,10 +882,10 @@ export default function LiveWebsite() {
             </section>
 
             {/* CALL TO ACTION DE CIERRE DE HOME */}
-            <section className="bg-gradient-to-r from-[#0f172a] to-[#0f766e] text-white rounded-3xl p-8 md:p-12 text-center space-y-6 shadow-lg relative overflow-hidden">
-              <div className="absolute inset-0 bg-radial-gradient from-teal-500/20 to-transparent pointer-events-none" />
+            <section className="bg-gradient-to-r from-[#002f6c] to-[#004b87] text-white rounded-3xl p-8 md:p-12 text-center space-y-6 shadow-lg relative overflow-hidden">
+              <div className="absolute inset-0 bg-radial-gradient from-red-500/15 to-transparent pointer-events-none" />
               <div className="max-w-2xl mx-auto space-y-4 relative z-10">
-                <span className="bg-[#d97706] text-slate-950 text-[9px] px-2.5 py-1 rounded-full font-extrabold uppercase font-mono inline-block">
+                <span className="bg-red-600 text-white text-[9px] px-3 py-1 rounded-full font-extrabold uppercase font-mono inline-block">
                   CAMPAÑA DE SALUD VISUAL URABÁ
                 </span>
                 <h2 className="text-2xl md:text-3xl font-extrabold font-display leading-tight">
@@ -662,9 +897,9 @@ export default function LiveWebsite() {
                 <div className="pt-4">
                   <button
                     onClick={() => setActiveTab("citas")}
-                    className="bg-white text-slate-950 hover:bg-slate-100 text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-xl transition-all shadow-md inline-flex items-center gap-2 cursor-pointer border border-white"
+                    className="bg-red-600 hover:bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-xl transition-all shadow-md inline-flex items-center gap-2 cursor-pointer border border-red-500/30"
                   >
-                    <Calendar className="w-4 h-4 text-[#0f766e]" />
+                    <Calendar className="w-4 h-4 text-white" />
                     <span>Agendar Cita Ahora</span>
                   </button>
                 </div>
@@ -691,8 +926,8 @@ export default function LiveWebsite() {
 
               {/* Try on shortcut widget */}
               <div className="bg-slate-50 border border-slate-100 p-4 rounded-2xl flex items-center gap-3 w-full md:w-auto">
-                <div className="w-10 h-10 rounded-xl bg-[#0f172a] flex items-center justify-center text-white">
-                  <Glasses className="w-5 h-5 text-teal-400" />
+                <div className="w-10 h-10 rounded-xl bg-[#002f6c] flex items-center justify-center text-white">
+                  <Glasses className="w-5 h-5 text-red-500" />
                 </div>
                 <div>
                   <span className="text-[10px] text-slate-400 font-bold block uppercase font-mono">Probador Activo</span>
@@ -702,7 +937,7 @@ export default function LiveWebsite() {
                       setIsTryOnOpen(true);
                       speakText(`Abriendo el probador virtual para la montura ${selectedFrame.name}`);
                     }}
-                    className="text-[10px] font-bold text-[#0f766e] hover:underline flex items-center gap-1 mt-0.5"
+                    className="text-[10px] font-bold text-red-600 hover:underline flex items-center gap-1 mt-0.5"
                   >
                     <span>Lanzar Probador Virtual 3D</span>
                     <ArrowRight className="w-3 h-3" />
@@ -711,179 +946,466 @@ export default function LiveWebsite() {
               </div>
             </div>
 
-            {/* FILTERS AND SEARCH PANEL */}
-            <div className="bg-white border border-slate-200 rounded-2xl p-4 shadow-3xs flex flex-col md:flex-row gap-4 items-center justify-between text-xs font-sans">
-              
-              {/* Search Bar */}
-              <div className="relative w-full md:w-72">
-                <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-                <input
-                  type="text"
-                  placeholder="Buscar por modelo o marca..."
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2 border border-slate-200 rounded-xl focus:outline-none focus:ring-1 focus:ring-slate-900 bg-slate-50/50 text-xs"
-                />
-              </div>
-
-              {/* Filters list */}
-              <div className="flex flex-wrap items-center gap-4 w-full md:w-auto">
-                {/* Brand Filter */}
-                <div className="flex items-center gap-1.5">
-                  <Filter className="w-3 h-3 text-slate-400" />
-                  <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Marca:</span>
-                  <select
-                    value={brandFilter}
-                    onChange={(e) => setBrandFilter(e.target.value)}
-                    className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
-                  >
-                    <option value="All">Todas</option>
-                    <option value="Ray-Ban">Ray-Ban</option>
-                    <option value="Oakley">Oakley</option>
-                    <option value="Carolina Herrera">Carolina Herrera</option>
-                    <option value="Carrera">Carrera</option>
-                    <option value="Vogue Eyewear">Vogue</option>
-                  </select>
-                </div>
-
-                {/* Shape Filter */}
-                <div className="flex items-center gap-1.5">
-                  <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Forma:</span>
-                  <select
-                    value={shapeFilter}
-                    onChange={(e) => setShapeFilter(e.target.value)}
-                    className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
-                  >
-                    <option value="All">Todas</option>
-                    <option value="Cuadrado">Cuadrado</option>
-                    <option value="Redondo">Redondo</option>
-                    <option value="Aviador">Aviador</option>
-                    <option value="Cat-Eye">Cat-Eye</option>
-                  </select>
-                </div>
-
-                {/* Material Filter */}
-                <div className="flex items-center gap-1.5">
-                  <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Material:</span>
-                  <select
-                    value={materialFilter}
-                    onChange={(e) => setMaterialFilter(e.target.value)}
-                    className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
-                  >
-                    <option value="All">Todos</option>
-                    <option value="Acetato">Acetato</option>
-                    <option value="Metal">Metal</option>
-                    <option value="Titanio">Titanio</option>
-                  </select>
-                </div>
-
-                {/* Clear Filter button if modified */}
-                {(brandFilter !== "All" || shapeFilter !== "All" || materialFilter !== "All" || searchQuery !== "") && (
-                  <button
-                    onClick={() => {
-                      setBrandFilter("All");
-                      setShapeFilter("All");
-                      setMaterialFilter("All");
-                      setSearchQuery("");
-                    }}
-                    className="text-[10px] font-bold text-red-600 hover:underline flex items-center gap-1 cursor-pointer"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" />
-                    <span>Limpiar filtros</span>
-                  </button>
-                )}
-              </div>
+            {/* CATEGORY SELECTOR FOR THE THREE MAIN CATALOGS */}
+            <div className="grid grid-cols-3 gap-2 md:gap-4 max-w-3xl mx-auto bg-slate-100 p-1.5 rounded-2xl border border-slate-200">
+              <button
+                onClick={() => {
+                  setSelectedCategory("oftalmicas");
+                  speakText("Catálogo de Gafas Oftálmicas cargado");
+                }}
+                className={`flex flex-col md:flex-row items-center justify-center gap-2 py-3 px-3 rounded-xl font-bold uppercase text-[10px] md:text-xs tracking-wider transition-all cursor-pointer ${
+                  selectedCategory === "oftalmicas"
+                    ? "bg-[#002f6c] text-white shadow-md"
+                    : "text-slate-600 hover:text-slate-900 hover:bg-white/50"
+                }`}
+              >
+                <Glasses className="w-4 h-4" />
+                <span>Gafas Oftálmicas</span>
+              </button>
+              <button
+                onClick={() => {
+                  setSelectedCategory("sol");
+                  speakText("Catálogo de Gafas de Sol cargado");
+                }}
+                className={`flex flex-col md:flex-row items-center justify-center gap-2 py-3 px-3 rounded-xl font-bold uppercase text-[10px] md:text-xs tracking-wider transition-all cursor-pointer ${
+                  selectedCategory === "sol"
+                    ? "bg-[#002f6c] text-white shadow-md"
+                    : "text-slate-600 hover:text-slate-900 hover:bg-white/50"
+                }`}
+              >
+                <Sparkles className="w-4 h-4 text-amber-400" />
+                <span>Gafas de Sol</span>
+              </button>
+              <button
+                onClick={() => {
+                  setSelectedCategory("contacto");
+                  speakText("Catálogo de Lentes de Contacto cargado");
+                }}
+                className={`flex flex-col md:flex-row items-center justify-center gap-2 py-3 px-3 rounded-xl font-bold uppercase text-[10px] md:text-xs tracking-wider transition-all cursor-pointer ${
+                  selectedCategory === "contacto"
+                    ? "bg-[#002f6c] text-white shadow-md"
+                    : "text-slate-600 hover:text-slate-900 hover:bg-white/50"
+                }`}
+              >
+                <Eye className="w-4 h-4 text-red-500" />
+                <span>Lentes de Contacto</span>
+              </button>
             </div>
 
-            {/* MAIN CATALOGUE LAYOUT WITH VIRTUAL TRY-ON EXPANDABLE WRAPPER */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-              
-              {/* Left Column: Product Cards Grid (lg:col-span-7) */}
-              <div className="lg:col-span-7 space-y-4">
-                <div className="flex justify-between items-baseline">
-                  <span className="text-[10px] font-mono text-slate-400 font-bold">MODELOS DISPONIBLES ({filteredFrames.length})</span>
-                  <span className="text-[10px] text-slate-400">Precios en Pesos Colombianos (COP)</span>
+            {/* FILTERS AND SEARCH PANEL */}
+            {selectedCategory === "contacto" ? (
+              <div className="bg-white border border-slate-200 rounded-2xl p-4 shadow-3xs flex flex-col md:flex-row gap-4 items-center justify-between text-xs font-sans animate-fade-in">
+                {/* Search Bar */}
+                <div className="relative w-full md:w-72">
+                  <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                  <input
+                    type="text"
+                    placeholder="Buscar lentes de contacto..."
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    className="w-full pl-9 pr-3 py-2 border border-slate-200 rounded-xl focus:outline-none focus:ring-1 focus:ring-slate-900 bg-slate-50/50 text-xs"
+                  />
                 </div>
 
-                {filteredFrames.length === 0 ? (
-                  <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center text-slate-500 text-xs">
-                    <AlertTriangle className="w-8 h-8 text-amber-500 mx-auto mb-2" />
-                    <span>No encontramos monturas que coincidan con los filtros seleccionados. Intente otra combinación.</span>
+                {/* Lens Filters */}
+                <div className="flex flex-wrap items-center gap-4 w-full md:w-auto">
+                  {/* Brand */}
+                  <div className="flex items-center gap-1.5">
+                    <Filter className="w-3 h-3 text-slate-400" />
+                    <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Marca:</span>
+                    <select
+                      value={lensBrandFilter}
+                      onChange={(e) => setLensBrandFilter(e.target.value)}
+                      className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
+                    >
+                      <option value="All">Todas</option>
+                      <option value="Acuvue">Acuvue</option>
+                      <option value="Air Optix">Air Optix</option>
+                      <option value="Biofinity">Biofinity</option>
+                      <option value="Dailies">Dailies</option>
+                    </select>
                   </div>
-                ) : (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    {filteredFrames.map((frame) => {
-                      const isCurrentlySelected = selectedFrame.id === frame.id;
-                      return (
-                        <div
-                          key={frame.id}
-                          className={`bg-white border rounded-3xl p-5 shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between cursor-pointer hover:-translate-y-0.5 group/prod relative overflow-hidden ${
-                            isCurrentlySelected 
-                              ? "ring-2 ring-teal-600 border-transparent bg-gradient-to-br from-teal-500/5 to-transparent" 
-                              : "border-slate-200/80 hover:border-slate-300"
-                          }`}
-                          onClick={() => {
-                            setSelectedFrame(frame);
-                            speakText(`Seleccionado modelo ${frame.name} de la marca ${frame.brand}.`);
-                          }}
-                        >
-                          {/* Selected active accent badge */}
-                          {isCurrentlySelected && (
-                            <div className="absolute top-2 right-2 bg-teal-600 text-white text-[8px] font-mono font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider z-10">
-                              Seleccionado
-                            </div>
-                          )}
 
+                  {/* Duration */}
+                  <div className="flex items-center gap-1.5">
+                    <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Reemplazo:</span>
+                    <select
+                      value={lensDurationFilter}
+                      onChange={(e) => setLensDurationFilter(e.target.value)}
+                      className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
+                    >
+                      <option value="All">Todos</option>
+                      <option value="Diario">Diario</option>
+                      <option value="Quincenal">Quincenal</option>
+                      <option value="Mensual">Mensual</option>
+                    </select>
+                  </div>
+
+                  {/* Type */}
+                  <div className="flex items-center gap-1.5">
+                    <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Tipo:</span>
+                    <select
+                      value={lensTypeFilter}
+                      onChange={(e) => setLensTypeFilter(e.target.value)}
+                      className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
+                    >
+                      <option value="All">Todos</option>
+                      <option value="Esférico">Esférico</option>
+                      <option value="Astigmatismo (Tórico)">Tórico (Astigmatismo)</option>
+                      <option value="Multifocal">Multifocal (Presbicia)</option>
+                    </select>
+                  </div>
+
+                  {/* Reset */}
+                  {(lensBrandFilter !== "All" || lensDurationFilter !== "All" || lensTypeFilter !== "All" || searchQuery !== "") && (
+                    <button
+                      onClick={() => {
+                        setLensBrandFilter("All");
+                        setLensDurationFilter("All");
+                        setLensTypeFilter("All");
+                        setSearchQuery("");
+                      }}
+                      className="text-[10px] font-bold text-red-600 hover:underline flex items-center gap-1 cursor-pointer"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                      <span>Limpiar filtros</span>
+                    </button>
+                  )}
+                </div>
+              </div>
+            ) : (
+              <div className="bg-white border border-slate-200 rounded-2xl p-4 shadow-3xs flex flex-col md:flex-row gap-4 items-center justify-between text-xs font-sans animate-fade-in">
+                {/* Search Bar */}
+                <div className="relative w-full md:w-72">
+                  <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                  <input
+                    type="text"
+                    placeholder="Buscar por modelo o marca..."
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    className="w-full pl-9 pr-3 py-2 border border-slate-200 rounded-xl focus:outline-none focus:ring-1 focus:ring-slate-900 bg-slate-50/50 text-xs"
+                  />
+                </div>
+
+                {/* Filters list */}
+                <div className="flex flex-wrap items-center gap-4 w-full md:w-auto">
+                  {/* Brand Filter */}
+                  <div className="flex items-center gap-1.5">
+                    <Filter className="w-3 h-3 text-slate-400" />
+                    <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Marca:</span>
+                    <select
+                      value={brandFilter}
+                      onChange={(e) => setBrandFilter(e.target.value)}
+                      className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
+                    >
+                      <option value="All">Todas</option>
+                      <option value="Ray-Ban">Ray-Ban</option>
+                      <option value="Oakley">Oakley</option>
+                      <option value="Carolina Herrera">Carolina Herrera</option>
+                      <option value="Carrera">Carrera</option>
+                      <option value="Vogue Eyewear">Vogue</option>
+                    </select>
+                  </div>
+
+                  {/* Shape Filter */}
+                  <div className="flex items-center gap-1.5">
+                    <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Forma:</span>
+                    <select
+                      value={shapeFilter}
+                      onChange={(e) => setShapeFilter(e.target.value)}
+                      className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
+                    >
+                      <option value="All">Todas</option>
+                      <option value="Cuadrado">Cuadrado</option>
+                      <option value="Redondo">Redondo</option>
+                      <option value="Aviador">Aviador</option>
+                      <option value="Cat-Eye">Cat-Eye</option>
+                    </select>
+                  </div>
+
+                  {/* Material Filter */}
+                  <div className="flex items-center gap-1.5">
+                    <span className="text-[10px] font-bold uppercase text-slate-400 font-mono">Material:</span>
+                    <select
+                      value={materialFilter}
+                      onChange={(e) => setMaterialFilter(e.target.value)}
+                      className="border border-slate-200 bg-white p-1 rounded text-xs focus:outline-none focus:ring-1 focus:ring-slate-900"
+                    >
+                      <option value="All">Todos</option>
+                      <option value="Acetato">Acetato</option>
+                      <option value="Metal">Metal</option>
+                      <option value="Titanio">Titanio</option>
+                    </select>
+                  </div>
+
+                  {/* Clear Filter button if modified */}
+                  {(brandFilter !== "All" || shapeFilter !== "All" || materialFilter !== "All" || searchQuery !== "") && (
+                    <button
+                      onClick={() => {
+                        setBrandFilter("All");
+                        setShapeFilter("All");
+                        setMaterialFilter("All");
+                        setSearchQuery("");
+                      }}
+                      className="text-[10px] font-bold text-red-600 hover:underline flex items-center gap-1 cursor-pointer"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                      <span>Limpiar filtros</span>
+                    </button>
+                  )}
+                </div>
+              </div>
+            )}
+
+            {/* MAIN CATALOGUE LAYOUT WITH VIRTUAL TRY-ON OR CONTACT LENSES SPECIAL GRID */}
+            {selectedCategory === "contacto" ? (
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 animate-fade-in">
+                {/* Contact Lens Cards Grid (lg:col-span-7) */}
+                <div className="lg:col-span-7 space-y-4">
+                  <div className="flex justify-between items-baseline">
+                    <span className="text-[10px] font-mono text-slate-400 font-bold uppercase">Lentes de Contacto Disponibles ({filteredContactLenses.length})</span>
+                    <span className="text-[10px] text-slate-400">Garantía Clínica de Adaptación</span>
+                  </div>
+
+                  {filteredContactLenses.length === 0 ? (
+                    <div className="bg-white border border-slate-200 rounded-3xl p-8 text-center text-slate-500 text-xs">
+                      <AlertTriangle className="w-8 h-8 text-amber-500 mx-auto mb-2" />
+                      <span>No encontramos lentes que coincidan con los filtros seleccionados. Intente otra combinación.</span>
+                    </div>
+                  ) : (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      {filteredContactLenses.map((lens) => (
+                        <div
+                          key={lens.id}
+                          className="bg-white border border-slate-200/80 hover:border-red-500/40 rounded-3xl p-5 shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between cursor-pointer group/lens relative overflow-hidden"
+                        >
                           <div>
                             {/* Brand label */}
                             <div className="flex justify-between items-start mb-2">
-                              <span className="text-[10px] font-black uppercase font-mono tracking-widest text-[#d97706]">
-                                {frame.brand}
+                              <span className="text-[10px] font-black uppercase font-mono tracking-widest text-red-600">
+                                {lens.brand.toUpperCase()}
                               </span>
-                              <span className="text-[8px] bg-slate-100 text-slate-500 font-bold font-mono px-2 py-0.5 rounded uppercase tracking-wider">
-                                {frame.type}
+                              <span className="text-[8px] bg-red-50 text-red-600 font-bold font-mono px-2 py-0.5 rounded-full uppercase tracking-wider">
+                                {lens.duration}
                               </span>
                             </div>
 
-                            {/* Styled Glasses vector representation */}
-                            <div className="w-full h-24 bg-gradient-to-tr from-slate-50 to-slate-100/50 rounded-2xl border border-slate-100 flex items-center justify-center p-4 mb-4 relative overflow-hidden transition-all duration-300 group-hover/prod:from-slate-100 group-hover/prod:to-slate-50">
-                              <div className="absolute inset-0 bg-teal-500/0 group-hover/prod:bg-teal-500/2 transition-colors duration-300 pointer-events-none" />
-                              <svg width="125" height="42" viewBox="0 0 200 60" className="text-slate-800 fill-none stroke-current stroke-[2.5] drop-shadow-sm transition-transform duration-300 group-hover/prod:scale-105">
-                                <path d={frame.svgPath} className="stroke-slate-900 fill-slate-900/10 transition-colors" />
-                              </svg>
+                            {/* Contact lens graphic representation */}
+                            <div className="w-full h-24 bg-gradient-to-tr from-slate-50 to-slate-100/50 rounded-2xl border border-slate-100 flex items-center justify-center p-4 mb-4 relative overflow-hidden group-hover/lens:from-slate-100">
+                              <div className="absolute inset-0 bg-red-500/0 group-hover/lens:bg-red-500/2 transition-colors duration-300 pointer-events-none" />
+                              
+                              {/* Nice visual container representation */}
+                              <div className="relative flex items-center justify-center">
+                                {/* Lens Box Visual */}
+                                <div className="w-20 h-11 bg-gradient-to-r from-[#002f6c] to-[#004b87] rounded-md shadow-xs border border-white/20 flex flex-col items-center justify-center text-white px-1">
+                                  <span className="text-[7px] font-black font-sans uppercase tracking-widest leading-none mb-0.5">{lens.brand}</span>
+                                  <div className="w-8 h-0.5 bg-red-500/60 rounded" />
+                                  <span className="text-[5px] text-slate-200 font-mono uppercase mt-0.5 leading-none">SOFT_LENS</span>
+                                </div>
+                                <div className="absolute -right-3 -bottom-1 w-7 h-7 rounded-full border-2 border-dashed border-red-500/30 bg-white/90 flex items-center justify-center text-red-500 font-bold font-mono text-[8px] transform rotate-12">
+                                  H2O
+                                </div>
+                              </div>
                             </div>
 
-                            <h3 className="font-extrabold text-xs text-slate-900 font-display tracking-tight group-hover/prod:text-teal-700 transition-colors">
-                              {frame.name}
+                            <h3 className="font-extrabold text-xs text-slate-900 font-display tracking-tight group-hover/lens:text-red-600 transition-colors">
+                              {lens.name}
                             </h3>
                             <p className="text-[10px] text-slate-500 mt-1 line-clamp-2 leading-relaxed">
-                              {frame.description}
+                              {lens.description}
                             </p>
+
+                            {/* Key specs chips */}
+                            <div className="flex flex-wrap gap-1 mt-2">
+                              <span className="text-[8px] bg-slate-50 border border-slate-100 text-slate-500 px-1.5 py-0.5 rounded font-mono uppercase">
+                                Agua: {lens.waterContent}
+                              </span>
+                              <span className="text-[8px] bg-slate-50 border border-slate-100 text-slate-500 px-1.5 py-0.5 rounded font-mono uppercase">
+                                {lens.type}
+                              </span>
+                              <span className="text-[8px] bg-slate-50 border border-slate-100 text-slate-500 px-1.5 py-0.5 rounded font-mono uppercase truncate max-w-[120px]">
+                                {lens.material.split(" ")[0]}
+                              </span>
+                            </div>
                           </div>
 
                           <div className="border-t border-slate-100 pt-3 mt-4 flex justify-between items-center text-xs">
-                            <span className="font-extrabold text-slate-900 font-mono text-[13px] tracking-tight">{frame.price}</span>
+                            <span className="font-extrabold text-slate-900 font-mono text-[13px] tracking-tight">{lens.price}</span>
                             <button
                               onClick={(e) => {
                                 e.stopPropagation();
-                                setSelectedFrame(frame);
-                                setIsTryOnOpen(true);
-                                speakText(`Abriendo el probador virtual para la montura ${frame.name}`);
+                                setSelectedService("Consulta de Lentes de Contacto y Adaptación");
+                                setActiveTab("citas");
+                                speakText(`Abriendo reserva para adaptación de lentes de contacto ${lens.name}`);
                               }}
-                              className="text-[9px] bg-slate-900 text-white hover:bg-[#0f766e] font-extrabold uppercase tracking-wider px-3.5 py-2 rounded-xl flex items-center gap-1.5 transition-all duration-300 shadow-xs cursor-pointer"
+                              className="text-[9px] bg-red-600 text-white hover:bg-red-700 font-extrabold uppercase tracking-wider px-3.5 py-2 rounded-xl flex items-center gap-1.5 transition-all duration-300 shadow-xs cursor-pointer"
                             >
-                              <Eye className="w-3.5 h-3.5 text-amber-300 animate-pulse" />
-                              <span>Probar</span>
+                              <Calendar className="w-3.5 h-3.5 text-white" />
+                              <span>Agendar Adaptación</span>
                             </button>
                           </div>
                         </div>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
 
-              {/* Right Column: Interactive Virtual Try-on Simulator (lg:col-span-5) */}
+                {/* Right Column: Contact Lens Informational Column (lg:col-span-5) */}
+                <div className="lg:col-span-5">
+                  <div className="sticky top-28 bg-white border border-slate-200 rounded-3xl p-5 shadow-md flex flex-col space-y-4">
+                    <div className="flex items-center gap-2 border-b border-slate-100 pb-3">
+                      <Eye className="w-5 h-5 text-red-600" />
+                      <div>
+                        <h3 className="font-bold text-xs uppercase tracking-wider text-slate-900">GUÍA DE ADAPTACIÓN CLÍNICA</h3>
+                        <p className="text-[10px] text-slate-400 font-sans">Protocolo de Cuidado de Urabá</p>
+                      </div>
+                    </div>
+
+                    <div className="space-y-4 text-xs leading-relaxed text-slate-600">
+                      <p>
+                        Los lentes de contacto son dispositivos médicos que requieren una **valoración de curvatura corneal (queratometría)** y película lagrimal antes de su uso.
+                      </p>
+
+                      <div className="bg-red-50/50 border border-red-100 p-3.5 rounded-2xl space-y-2">
+                        <strong className="text-red-800 block text-[11px] uppercase tracking-wide font-bold">Ventajas de comprar en Lafam Urabá:</strong>
+                        <ul className="list-disc pl-4 space-y-1 text-[10px] text-slate-600">
+                          <li>Adaptación y entrenamiento de postura personalizados.</li>
+                          <li>Control gratuito de tolerancia a los 15 días de uso.</li>
+                          <li>Garantía de originalidad directa de laboratorios (Alcon, Johnson & Johnson, CooperVision).</li>
+                        </ul>
+                      </div>
+
+                      <div className="space-y-3">
+                        <h4 className="font-extrabold text-[11px] text-slate-800 uppercase tracking-wider">Pasos para comprar tus lentes:</h4>
+                        <div className="flex gap-2 text-[10px]">
+                          <div className="w-5 h-5 rounded-full bg-[#002f6c] text-white flex items-center justify-center font-bold flex-shrink-0">
+                            1
+                          </div>
+                          <div>
+                            <strong>Agenda Examen de Adaptación:</strong> Evaluamos tu córnea y te entregamos lentes de prueba.
+                          </div>
+                        </div>
+                        <div className="flex gap-2 text-[10px]">
+                          <div className="w-5 h-5 rounded-full bg-[#002f6c] text-white flex items-center justify-center font-bold flex-shrink-0">
+                            2
+                          </div>
+                          <div>
+                            <strong>Prueba de Tolerancia:</strong> Usas los lentes de prueba por unos días para asegurar el confort.
+                          </div>
+                        </div>
+                        <div className="flex gap-2 text-[10px]">
+                          <div className="w-5 h-5 rounded-full bg-[#002f6c] text-white flex items-center justify-center font-bold flex-shrink-0">
+                            3
+                          </div>
+                          <div>
+                            <strong>Compra Directa:</strong> Solicitas tus cajas con tu fórmula exacta y envío a Apartadó y Urabá.
+                          </div>
+                        </div>
+                      </div>
+
+                      <button
+                        onClick={() => {
+                          setSelectedService("Consulta de Lentes de Contacto y Adaptación");
+                          setActiveTab("citas");
+                          speakText("Abriendo reserva para adaptación de lentes de contacto.");
+                        }}
+                        className="w-full bg-[#002f6c] hover:bg-[#001f4c] text-white text-[10px] font-extrabold uppercase tracking-wider py-3 px-4 rounded-xl transition-all shadow-md text-center cursor-pointer"
+                      >
+                        Agendar Examen de Lentes de Contacto
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                {/* Left Column: Product Cards Grid (lg:col-span-7) */}
+                <div className="lg:col-span-7 space-y-4">
+                  <div className="flex justify-between items-baseline">
+                    <span className="text-[10px] font-mono text-slate-400 font-bold uppercase">MODELOS DISPONIBLES ({filteredFrames.length})</span>
+                    <span className="text-[10px] text-slate-400">Precios en Pesos Colombianos (COP)</span>
+                  </div>
+
+                  {filteredFrames.length === 0 ? (
+                    <div className="bg-white border border-slate-200 rounded-3xl p-8 text-center text-slate-500 text-xs">
+                      <AlertTriangle className="w-8 h-8 text-amber-500 mx-auto mb-2" />
+                      <span>No encontramos monturas que coincidan con los filtros seleccionados. Intente otra combinación.</span>
+                    </div>
+                  ) : (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      {filteredFrames.map((frame) => {
+                        const isCurrentlySelected = selectedFrame.id === frame.id;
+                        return (
+                          <div
+                            key={frame.id}
+                            className={`bg-white border rounded-3xl p-5 shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between cursor-pointer hover:-translate-y-0.5 group/prod relative overflow-hidden ${
+                              isCurrentlySelected 
+                                ? "ring-2 ring-red-600 border-transparent bg-gradient-to-br from-red-500/5 to-transparent" 
+                                : "border-slate-200/80 hover:border-slate-300"
+                            }`}
+                            onClick={() => {
+                              setSelectedFrame(frame);
+                              speakText(`Seleccionado modelo ${frame.name} de la marca ${frame.brand}.`);
+                            }}
+                          >
+                            {/* Selected active accent badge */}
+                            {isCurrentlySelected && (
+                              <div className="absolute top-2 right-2 bg-red-600 text-white text-[8px] font-mono font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider z-10">
+                                Seleccionado
+                              </div>
+                            )}
+
+                            <div>
+                              {/* Brand label */}
+                              <div className="flex justify-between items-start mb-2">
+                                <span className="text-[10px] font-black uppercase font-mono tracking-widest text-[#d97706]">
+                                  {frame.brand}
+                                </span>
+                                <span className="text-[8px] bg-slate-100 text-slate-500 font-bold font-mono px-2 py-0.5 rounded uppercase tracking-wider">
+                                  {frame.type}
+                                </span>
+                              </div>
+
+                              {/* Styled Glasses vector representation */}
+                              <div className="w-full h-24 bg-gradient-to-tr from-slate-50 to-slate-100/50 rounded-2xl border border-slate-100 flex items-center justify-center p-4 mb-4 relative overflow-hidden transition-all duration-300 group-hover/prod:from-slate-100 group-hover/prod:to-slate-50">
+                                <div className="absolute inset-0 bg-red-500/0 group-hover/prod:bg-red-500/2 transition-colors duration-300 pointer-events-none" />
+                                <svg width="125" height="42" viewBox="0 0 200 60" className="text-slate-800 fill-none stroke-current stroke-[2.5] drop-shadow-sm transition-transform duration-300 group-hover/prod:scale-105">
+                                  <path d={frame.svgPath} className="stroke-slate-900 fill-slate-900/10 transition-colors" />
+                                </svg>
+                              </div>
+
+                              <h3 className="font-extrabold text-xs text-slate-900 font-display tracking-tight group-hover/prod:text-red-600 transition-colors">
+                                {frame.name}
+                              </h3>
+                              <p className="text-[10px] text-slate-500 mt-1 line-clamp-2 leading-relaxed">
+                                {frame.description}
+                              </p>
+                            </div>
+
+                            <div className="border-t border-slate-100 pt-3 mt-4 flex justify-between items-center text-xs">
+                              <span className="font-extrabold text-slate-900 font-mono text-[13px] tracking-tight">{frame.price}</span>
+                              <button
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  setSelectedFrame(frame);
+                                  setIsTryOnOpen(true);
+                                  speakText(`Abriendo el probador virtual para la montura ${frame.name}`);
+                                }}
+                                className="text-[9px] bg-slate-900 text-white hover:bg-red-600 font-extrabold uppercase tracking-wider px-3.5 py-2 rounded-xl flex items-center gap-1.5 transition-all duration-300 shadow-xs cursor-pointer"
+                              >
+                                <Eye className="w-3.5 h-3.5 text-amber-300 animate-pulse" />
+                                <span>Probar</span>
+                              </button>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
+                </div>
+
+                {/* Right Column: Interactive Virtual Try-on Simulator (lg:col-span-5) */}
               <div className="lg:col-span-5">
                 <div className="sticky top-28 bg-white border border-slate-200 rounded-3xl p-5 shadow-md flex flex-col space-y-4">
                   <div className="flex items-center justify-between border-b border-slate-100 pb-3">
@@ -1125,8 +1647,9 @@ export default function LiveWebsite() {
                 </div>
               </div>
             </div>
-          </div>
-        )}
+          )}
+        </div>
+      )}
 
         {/* ==================== TAB 3: AGENDAR CITA MÉDICA ==================== */}
         {activeTab === "citas" && (

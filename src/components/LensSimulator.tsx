@@ -9,8 +9,8 @@ export default function LensSimulator() {
   return (
     <div className="bg-white border border-slate-200/90 rounded-3xl p-6 md:p-8 shadow-xl max-w-4xl mx-auto space-y-6">
       <div className="text-center max-w-xl mx-auto space-y-2">
-        <div className="inline-flex items-center gap-1.5 bg-teal-50 border border-teal-100 text-teal-800 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-          <Sparkles className="w-3.5 h-3.5 text-teal-600 animate-pulse" />
+        <div className="inline-flex items-center gap-1.5 bg-red-50 border border-red-100 text-red-800 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+          <Sparkles className="w-3.5 h-3.5 text-red-600 animate-pulse" />
           <span>Laboratorio de Simulación de Lentes</span>
         </div>
         <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 font-sans tracking-tight">
@@ -39,13 +39,13 @@ export default function LensSimulator() {
               }}
               className={`flex flex-col items-center justify-center py-2.5 px-2 rounded-xl transition-all cursor-pointer text-center ${
                 isActive
-                  ? "bg-[#0f766e] text-white shadow-md"
+                  ? "bg-[#002f6c] text-white shadow-md"
                   : "text-slate-600 hover:text-slate-900 hover:bg-white/40"
               }`}
             >
-              <IconComp className={`w-4 h-4 mb-1 ${isActive ? "text-amber-300 animate-pulse" : "text-[#0f766e]"}`} />
+              <IconComp className={`w-4 h-4 mb-1 ${isActive ? "text-amber-300 animate-pulse" : "text-[#002f6c]"}`} />
               <span className="text-[11px] font-bold block leading-tight">{lens.label}</span>
-              <span className={`text-[8px] block opacity-85 ${isActive ? "text-teal-100" : "text-slate-400"}`}>{lens.subtitle}</span>
+              <span className={`text-[8px] block opacity-85 ${isActive ? "text-slate-100" : "text-slate-400"}`}>{lens.subtitle}</span>
             </button>
           );
         })}
@@ -314,7 +314,7 @@ export default function LensSimulator() {
                   }`} />
                 </button>
 
-                <span className={`text-[10px] font-bold ${antireflectiveActive ? "text-teal-400" : "text-slate-400"}`}>CON AR FILTER</span>
+                <span className={`text-[10px] font-bold ${antireflectiveActive ? "text-red-400" : "text-slate-400"}`}>CON AR FILTER</span>
               </div>
             </div>
           </div>
@@ -324,13 +324,13 @@ export default function LensSimulator() {
       {/* Clinical Info Footer */}
       <div className="bg-slate-50 border border-slate-200/50 rounded-2xl p-4 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-sans">
         <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-[#0f766e] flex-shrink-0">
-            <HelpCircle className="w-5 h-5 text-[#0f766e]" />
+          <div className="w-9 h-9 rounded-xl bg-red-50 border border-red-100 flex items-center justify-center text-red-600 flex-shrink-0">
+            <HelpCircle className="w-5 h-5 text-red-600" />
           </div>
           <div>
             <strong className="text-slate-900 block font-semibold">¿Por qué es importante?</strong>
             <p className="text-slate-500 text-[11px] leading-snug">
-              Nuestras lunas oftálmicas incorporan estas tres tecnologías según tu receta clínica. Mejora el confort visual al computador, manejando o bajo el sol de Apartadó.
+              Nuestras lunas oftálmicas incorporan estas tres tecnologías según tu receta clínica. Mejora el confort visual al computador, manejando o bajo el sol de Urabá.
             </p>
           </div>
         </div>

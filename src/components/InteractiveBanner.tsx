@@ -101,18 +101,18 @@ export default function InteractiveBanner({
   };
 
   return (
-    <div className="relative w-full rounded-3xl overflow-hidden shadow-2xl border border-slate-800 bg-slate-950 transition-all duration-300">
+    <div className={`relative w-full rounded-3xl overflow-hidden shadow-2xl border border-slate-800 bg-gradient-to-br ${activeSlide.gradient} transition-all duration-500`}>
       
       {/* Decorative vector matrix elements */}
       <div className="absolute inset-0 bg-[radial-gradient(#ffffff03_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none z-0" />
-      <div className="absolute top-0 right-0 w-[500px] h-[300px] bg-teal-500/5 blur-[120px] pointer-events-none z-0 rounded-full" />
-      <div className="absolute bottom-0 left-[20%] w-[350px] h-[200px] bg-amber-500/5 blur-[90px] pointer-events-none z-0 rounded-full" />
+      <div className="absolute top-0 right-0 w-[500px] h-[300px] bg-red-500/5 blur-[120px] pointer-events-none z-0 rounded-full" />
+      <div className="absolute bottom-0 left-[20%] w-[350px] h-[200px] bg-blue-500/5 blur-[90px] pointer-events-none z-0 rounded-full" />
 
       {/* Interactive top configuration bar */}
       <div className="bg-slate-900/95 border-b border-slate-800/80 px-6 py-3 flex flex-wrap items-center justify-between gap-4 relative z-10 text-xs">
         <div className="flex items-center gap-2">
-          <div className="w-2 h-2 rounded-full bg-teal-400 animate-ping" />
-          <span className="font-mono text-[10px] text-teal-400 tracking-widest uppercase font-bold">
+          <div className="w-2 h-2 rounded-full bg-red-500 animate-ping" />
+          <span className="font-mono text-[10px] text-red-400 tracking-widest uppercase font-bold">
             BANNER MULTIMEDIA INTERACTIVO
           </span>
           <span className="text-[9px] bg-slate-800 border border-slate-700 text-slate-400 px-2 py-0.5 rounded font-mono uppercase">
@@ -131,7 +131,7 @@ export default function InteractiveBanner({
                 setAutoplaySpeed(Number(e.target.value));
                 speakText(`Velocidad de transición ajustada a ${Number(e.target.value) / 1000} segundos.`);
               }}
-              className="bg-transparent text-teal-400 font-bold focus:outline-none cursor-pointer border-none p-0 pr-1 text-[10px]"
+              className="bg-transparent text-red-400 font-bold focus:outline-none cursor-pointer border-none p-0 pr-1 text-[10px]"
             >
               <option value="3000" className="bg-slate-950 text-white">3s</option>
               <option value="5000" className="bg-slate-950 text-white">5s</option>
@@ -152,12 +152,12 @@ export default function InteractiveBanner({
             }}
             className={`px-3 py-1 rounded-lg border flex items-center gap-1.5 transition-all cursor-pointer ${
               narratorEnabled 
-                ? "bg-teal-500/20 text-teal-300 border-teal-500/40" 
+                ? "bg-red-500/20 text-red-300 border-red-500/40" 
                 : "bg-slate-950 border-slate-800 text-slate-400 hover:text-white"
             }`}
             title="Narrar automáticamente cada anuncio"
           >
-            {narratorEnabled ? <Volume2 className="w-3.5 h-3.5 text-teal-400" /> : <VolumeX className="w-3.5 h-3.5 text-slate-500" />}
+            {narratorEnabled ? <Volume2 className="w-3.5 h-3.5 text-red-400" /> : <VolumeX className="w-3.5 h-3.5 text-slate-500" />}
             <span className="hidden sm:inline">NARRADOR</span>
           </button>
 
@@ -169,13 +169,13 @@ export default function InteractiveBanner({
             }}
             className={`px-3 py-1 rounded-lg border flex items-center gap-1.5 transition-all cursor-pointer ${
               isPlaying 
-                ? "bg-slate-950 border-slate-800 text-teal-400" 
+                ? "bg-slate-950 border-slate-800 text-red-400" 
                 : "bg-amber-500/10 text-amber-300 border-amber-500/30"
             }`}
           >
             {isPlaying ? (
               <>
-                <Pause className="w-3 h-3 text-teal-400 fill-teal-400" />
+                <Pause className="w-3 h-3 text-red-400 fill-red-400" />
                 <span className="hidden sm:inline">REPRODUCIENDO</span>
               </>
             ) : (
@@ -254,7 +254,7 @@ export default function InteractiveBanner({
                     onActionTrigger(activeSlide.ctaAction);
                     speakText(`Redireccionando a la sección correspondiente para ${activeSlide.ctaText}`);
                   }}
-                  className="bg-gradient-to-r from-teal-600 to-teal-700 hover:from-teal-500 hover:to-teal-600 text-white text-xs font-bold uppercase tracking-widest px-6 py-3.5 rounded-xl transition-all duration-300 shadow-md flex items-center gap-2 cursor-pointer border border-teal-400/20 hover:scale-[1.01]"
+                  className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white text-xs font-bold uppercase tracking-widest px-6 py-3.5 rounded-xl transition-all duration-300 shadow-md flex items-center gap-2 cursor-pointer border border-red-400/20 hover:scale-[1.01]"
                 >
                   <MousePointerClick className="w-4 h-4 text-amber-300 animate-pulse" />
                   <span>{activeSlide.ctaText}</span>
@@ -312,7 +312,7 @@ export default function InteractiveBanner({
                   }}
                   className={`h-2 rounded-full transition-all cursor-pointer ${
                     currentIndex === idx 
-                      ? "w-8 bg-teal-500 shadow-[0_0_8px_rgba(20,184,166,0.5)]" 
+                      ? "w-8 bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.5)]" 
                       : "w-2 bg-slate-700 hover:bg-slate-600"
                   }`}
                   title={`Ir al anuncio ${idx + 1}`}

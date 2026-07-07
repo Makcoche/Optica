@@ -47,11 +47,11 @@ export default function EyeStrainTest({ onGoToBooking }: { onGoToBooking: () => 
       
       {/* Header */}
       <div className="flex items-start gap-4">
-        <div className="w-12 h-12 rounded-2xl bg-teal-50 border border-teal-100 flex items-center justify-center text-[#0f766e] flex-shrink-0">
-          <Shield className="w-6 h-6 text-[#0f766e]" />
+        <div className="w-12 h-12 rounded-2xl bg-red-50 border border-red-100 flex items-center justify-center text-red-600 flex-shrink-0">
+          <Shield className="w-6 h-6 text-red-600" />
         </div>
         <div>
-          <div className="inline-flex items-center gap-1.5 bg-[#0f766e]/10 text-[#0f766e] text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full font-mono mb-1">
+          <div className="inline-flex items-center gap-1.5 bg-red-600/10 text-red-600 text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full font-mono mb-1">
             <Sparkles className="w-3 h-3 text-amber-500 animate-pulse" />
             <span>Tamizaje Clínico Preventivo</span>
           </div>
@@ -81,13 +81,13 @@ export default function EyeStrainTest({ onGoToBooking }: { onGoToBooking: () => 
                   onClick={() => toggleCheck(q.id)}
                   className={`p-3 border rounded-xl flex items-start gap-3 cursor-pointer transition-all ${
                     isChecked
-                      ? "border-teal-600 bg-teal-50/10 shadow-3xs"
+                      ? "border-red-600 bg-red-50/10 shadow-3xs"
                       : "border-slate-100 hover:border-slate-200 bg-slate-50/50"
                   }`}
                 >
                   <div className="mt-0.5">
                     <div className={`w-4.5 h-4.5 rounded border transition-colors flex items-center justify-center ${
-                      isChecked ? "bg-teal-700 border-teal-700 text-white" : "border-slate-300 bg-white"
+                      isChecked ? "bg-red-600 border-red-600 text-white" : "border-slate-300 bg-white"
                     }`}>
                       {isChecked && <CheckCircle className="w-3.5 h-3.5 text-white" />}
                     </div>
@@ -143,7 +143,7 @@ export default function EyeStrainTest({ onGoToBooking }: { onGoToBooking: () => 
             {/* Direct Booking Link */}
             <button
               onClick={onGoToBooking}
-              className="w-full bg-[#0f766e] hover:bg-[#0d5e58] text-white text-[10px] font-bold uppercase tracking-wider py-3 px-4 rounded-xl transition-all shadow-md cursor-pointer border border-teal-500/20"
+              className="w-full bg-red-600 hover:bg-red-700 text-white text-[10px] font-bold uppercase tracking-wider py-3 px-4 rounded-xl transition-all shadow-md cursor-pointer border border-red-500/20"
             >
               Agendar Valoración Presencial
             </button>
