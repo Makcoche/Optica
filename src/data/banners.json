@@ -1,0 +1,58 @@
+[
+  {
+    "id": "promo-apertada",
+    "badge": "OFERTA DE TEMPORADA",
+    "title": "Salud Visual Premium en Apartadó",
+    "subtitle": "Hasta 25% de descuento en monturas seleccionadas de marcas de lujo con fórmula.",
+    "ctaText": "Agendar Examen",
+    "ctaAction": "citas",
+    "stats": "25% OFF",
+    "statsLabel": "En marcas importadas",
+    "gradient": "from-[#0f172a] via-[#0d5e58]/80 to-[#1e293b]",
+    "badgeColor": "bg-teal-500/10 text-teal-300 border-teal-500/25",
+    "accentColor": "text-teal-400",
+    "description": "Ven y conócenos. Diagnóstico con equipos médicos digitales computarizados de última generación y asesoramiento estético computarizado de acuerdo a tus rasgos faciales."
+  },
+  {
+    "id": "blue-light-shield",
+    "badge": "PROTECCIÓN DIGITAL",
+    "title": "Lentes Blue-Cut de Alta Densidad",
+    "subtitle": "Protección activa frente a la luz azul nociva de computadores y celulares.",
+    "ctaText": "Simular Lentes",
+    "ctaAction": "catalogo",
+    "stats": "99.8%",
+    "statsLabel": "Filtro UV & Azul",
+    "gradient": "from-[#0b0f19] via-[#1e293b] to-[#111827]",
+    "badgeColor": "bg-amber-500/10 text-amber-300 border-amber-500/25",
+    "accentColor": "text-amber-400",
+    "description": "Nuestros lentes bloquean el espectro azul-violeta dañino emitido por dispositivos móviles, eliminando la fatiga ciliar, la resequedad ocular y previniendo los molestos dolores de cabeza diarios."
+  },
+  {
+    "id": "clinica-optometria",
+    "badge": "EQUIPAMIENTO CLÍNICO",
+    "title": "Optometría Especializada 100% Digital",
+    "subtitle": "Exámenes refractivos computarizados liderados por la Dra. Luz Marina Gómez.",
+    "ctaText": "Ver Especialistas",
+    "ctaAction": "nosotros",
+    "stats": "40 MIN",
+    "statsLabel": "Análisis Exhaustivo",
+    "gradient": "from-[#020617] via-[#0369a1]/30 to-[#0f172a]",
+    "badgeColor": "bg-sky-500/10 text-sky-300 border-sky-500/25",
+    "accentColor": "text-sky-400",
+    "description": "Evaluamos no solo tu agudeza visual sino tu salud ocular general: presión intraocular, fondo de ojo, motilidad ocular y tamizaje preventivo para fatiga visual digital."
+  },
+  {
+    "id": "garantia-satisfaccion",
+    "badge": "GARANTÍA DE LUJO",
+    "title": "Garantía de Adaptación de 30 Días",
+    "subtitle": "Si no te adaptas a tus nuevos lentes, los recalibramos sin costo adicional.",
+    "ctaText": "Agendar Diagnóstico",
+    "ctaAction": "citas",
+    "stats": "100%",
+    "statsLabel": "Garantizado",
+    "gradient": "from-[#0f172a] via-[#4338ca]/30 to-[#0b0f19]",
+    "badgeColor": "bg-indigo-500/10 text-indigo-300 border-indigo-500/25",
+    "accentColor": "text-indigo-400",
+    "description": "Respaldamos cada uno de nuestros diagnósticos y productos. Disfruta de la tranquilidad de saber que tu adaptación está totalmente protegida por nuestra política de satisfacción premium."
+  }
+]

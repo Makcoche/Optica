@@ -1,0 +1,6 @@
+{
+  "name": "Expediente Técnico Óptica Escorcia",
+  "description": "Expediente técnico completo de diseño y desarrollo web para Óptica Escorcia, elaborado por Sinergia Agencia Creativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
